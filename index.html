@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#162e27" />
+    <title>HB Sure Premium — 100% Pure Botanical Skincare, Haircare & Wellness</title>
+    <meta
+      name="description"
+      content="Shop HB Sure Premium natural organic haircare, skincare, body care, and unadulterated wild honey. 100% chemical-free botanical formulas delivered nationwide."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" role="region" aria-label="Promotions">
+      <div class="container announcement-inner">
+        <p>
+          <span class="pill-accent">NEW</span>
+          Use code <strong>HBSURE20</strong> at checkout for <strong>20% off</strong> your order
+          <span class="dot-sep" aria-hidden="true">•</span>
+          Free delivery on orders over <strong>&#8358;25,000</strong>
+        </p>
+        <a href="https://wa.me/2348101065401" target="_blank" rel="noopener noreferrer" class="announcement-link">
+          Order via WhatsApp: 0810 106 5401
+        </a>
+      </div>
+    </div>
+
+    <!-- Sticky Glass Header -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="HB Sure Premium Home">
+          <img src="./img/logoo.jpg" alt="HB Sure Logo" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">HB SURE</span>
+            <span class="brand-sub">Premium Botanicals</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+          <button class="nav-close-btn" id="navCloseBtn" aria-label="Close navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#shop" class="nav-link active">Shop</a></li>
+            <li><a href="#collections" class="nav-link">Collections</a></li>
+            <li><a href="#story" class="nav-link">Ingredients</a></li>
+            <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <div class="mobile-nav-footer">
+            <a href="https://wa.me/2348101065401" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="searchToggleBtn" aria-label="Search products" title="Search products">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+          </button>
+
+          <button class="icon-btn" id="wishlistFilterBtn" aria-label="View saved products" title="Saved items">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+            <span class="badge hidden" id="wishlistBadge">0</span>
+          </button>
+
+          <button class="cart-trigger-btn" id="cartOpenBtn" aria-label="Open shopping bag">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="cart-label">Bag</span>
+            <span class="cart-count" id="cartBadge">0</span>
+          </button>
+
+          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Header Search Bar -->
+      <div class="header-search-bar" id="headerSearchBar" aria-hidden="true">
+        <div class="container header-search-inner">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.5-3.5" />
+          </svg>
+          <input
+            type="search"
+            id="headerSearchInput"
+            placeholder="Search products or ingredients (e.g., Black Soap, Shea Butter, Honey, Castor Oil)..."
+            autocomplete="off"
+          />
+          <button class="text-btn" id="headerSearchClose">Close</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Editorial Split Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              100% Pure Botanical Wellness · Chemical-Free
+            </span>
+            <h1 class="hero-title">
+              You Can't Put a Price on <em>Natural</em> Health.
+            </h1>
+            <p class="hero-desc">
+              Handcrafted organic haircare, African black soap, glow oils, and raw unadulterated wild honey — formulated without harsh chemicals to nourish your hair, skin, and home.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn btn-primary btn-lg">
+                Shop Collection
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a href="#story" class="btn btn-outline btn-lg">Our Ingredients</a>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric">
+                <strong>100%</strong>
+                <span>Harmful Chemical-Free</span>
+              </div>
+              <div class="metric-divider" aria-hidden="true"></div>
+              <div class="metric">
+                <strong>9+</strong>
+                <span>Artisan Formulas</span>
+              </div>
+              <div class="metric-divider" aria-hidden="true"></div>
+              <div class="metric">
+                <strong>4.9 ★</strong>
+                <span>Loved Nationwide</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img
+                src="./img/WALLPAPER.png"
+                alt="HB Sure natural botanical skincare and herbal infusions"
+                class="hero-main-img"
+              />
+              <div class="hero-badge-top">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+                <span>Gentle for All Skin &amp; Hair Types</span>
+              </div>
+            </div>
+
+            <!-- Interactive Floating Spotlight Card -->
+            <button class="hero-spotlight-card" id="heroSpotlightBtn" type="button" aria-label="View African Black Soap">
+              <img src="./img/images from ms  habibat/Black Soap 2.jpg" alt="HB Sure African Black Soap" />
+              <div class="spotlight-info">
+                <span class="spotlight-tag">Bestseller</span>
+                <strong>African Black Soap</strong>
+                <span class="spotlight-price">&#8358;5,500</span>
+              </div>
+              <span class="spotlight-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Value Proposition Strip -->
+      <section class="pillars-section" aria-label="Why choose HB Sure">
+        <div class="container pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <div>
+              <h3>100% Pure Botanicals</h3>
+              <p>Zero parabens, sulphates, or synthetic fillers — strictly plant-derived goodness.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2" />
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Nationwide Delivery</h3>
+              <p>Fast, carefully sealed doorstep shipping across Nigeria with free delivery over &#8358;25k.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div>
+              <h3>Family-Safe Formulas</h3>
+              <p>Dermatologically gentle &amp; crafted to be safe for men, women, and children alike.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <div>
+              <h3>Direct Support</h3>
+              <p>Instant order updates and personalized skincare advice via WhatsApp or online.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main E-Commerce Catalog Section -->
+      <section class="shop-section" id="shop">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-kicker">The Apothecary Catalog</span>
+              <h2 class="section-title">Featured Natural Products</h2>
+            </div>
+            <p class="section-subtitle">
+              Every bottle and jar is freshly formulated in small batches using authentic African herbs, cold-pressed oils, and pure botanicals.
+            </p>
+          </div>
+
+          <!-- Filter, Search & Sort Toolbar -->
+          <div class="shop-toolbar">
+            <div class="category-pills" id="categoryPills" role="tablist" aria-label="Product categories">
+              <button class="pill active" data-category="all" role="tab" aria-selected="true">All Products</button>
+              <button class="pill" data-category="Hair Care" role="tab" aria-selected="false">Hair Care</button>
+              <button class="pill" data-category="Skin Care" role="tab" aria-selected="false">Skin Care</button>
+              <button class="pill" data-category="Body Care" role="tab" aria-selected="false">Body Care</button>
+              <button class="pill" data-category="Wellness" role="tab" aria-selected="false">Wellness</button>
+              <button class="pill" data-category="Home & Fresh" role="tab" aria-selected="false">Home &amp; Fresh</button>
+              <button class="pill pill-saved" data-category="saved" role="tab" aria-selected="false">
+                Saved (<span id="savedTabCount">0</span>)
+              </button>
+            </div>
+
+            <div class="toolbar-controls">
+              <div class="inline-search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M20 20l-3.5-3.5" />
+                </svg>
+                <input type="search" id="catalogSearchInput" placeholder="Filter by name or ingredient..." aria-label="Filter products" />
+              </div>
+
+              <div class="sort-wrapper">
+                <label for="sortSelect" class="sr-only">Sort products</label>
+                <select id="sortSelect" class="sort-select">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating">Top Rated</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="results-meta" id="resultsMeta">Showing 9 products</div>
+
+          <!-- Dynamic Product Grid -->
+          <div class="product-grid" id="productGrid" aria-live="polite">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Curated Collections Editorial Banners -->
+      <section class="collections-section" id="collections">
+        <div class="container">
+          <div class="collections-grid">
+            <article class="collection-card collection-hair">
+              <img src="./img/Foto-natural-products.jpg" alt="Herbal haircare botanicals" class="collection-bg" />
+              <div class="collection-overlay"></div>
+              <div class="collection-content">
+                <span class="collection-tag">Complete Hair Ritual</span>
+                <h3>Strengthen, Grow &amp; Restore Volume</h3>
+                <p>Pair our Herbal Hair Magic Booster with Chebe-infused Hair Oil and Sulphate-Free Volumizing Shampoo.</p>
+                <button class="btn btn-light collection-cta" data-filter="Hair Care">
+                  Explore Hair Care →
+                </button>
+              </div>
+            </article>
+
+            <article class="collection-card collection-skin">
+              <img src="./img/bannerbox.jpg" alt="Natural radiant skincare essentials" class="collection-bg" />
+              <div class="collection-overlay"></div>
+              <div class="collection-content">
+                <span class="collection-tag">Radiant Skin Edit</span>
+                <h3>Glow Naturally Without Harsh Bleaching</h3>
+                <p>Clarify with African Black Soap, then lock in luminous hydration with Vitamin C &amp; Shea Butter oils.</p>
+                <button class="btn btn-light collection-cta" data-filter="Skin Care">
+                  Explore Skin Care →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promo Banner -->
+      <section class="promo-band">
+        <div class="container promo-card">
+          <div class="promo-copy">
+            <span class="eyebrow eyebrow-light">Limited Time Offer</span>
+            <h2>Save 20% On Your First Natural Care Order</h2>
+            <p>Experience pure, chemical-free beauty crafted for long-term skin and hair vitality. Apply code <strong>HBSURE20</strong> directly in your shopping bag.</p>
+          </div>
+          <div class="promo-actions">
+            <button class="btn btn-amber btn-lg" id="copyPromoBtn" type="button">
+              Copy Code: HBSURE20
+            </button>
+            <a href="#shop" class="btn btn-ghost-light btn-lg">Browse All</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Story & Botanical Ingredients -->
+      <section class="story-section" id="story">
+        <div class="container story-grid">
+          <div class="story-visual">
+            <div class="story-photo-wrap">
+              <img
+                src="./img/images from ms  habibat/IMG-20241116-WA0001.jpg"
+                alt="HB Sure authentic range of natural products including Wild Honey, Hair Magic, Shampoo, Hair Oil, Roll-On and African Black Soap"
+              />
+            </div>
+            <div class="story-caption-card">
+              <strong>Freshly Batched &amp; Tamper-Sealed</strong>
+              <p>Every HB Sure product is individually safety-sealed for freshness and purity.</p>
+            </div>
+          </div>
+
+          <div class="story-content">
+            <span class="section-kicker">Crafted by Nature</span>
+            <h2 class="section-title">Honest Ingredients You Can Actually Read</h2>
+            <p class="story-lead">
+              HB Sure Premium was born from a simple conviction: everyday personal care should heal, nourish, and protect — never compromise your health with synthetic shortcuts.
+            </p>
+
+            <div class="ingredients-grid">
+              <div class="ingredient-item">
+                <span class="ingredient-num">01</span>
+                <div>
+                  <h4>Chebe, Amla &amp; Jamaican Black Castor</h4>
+                  <p>Time-tested herbal infusions that fortify weak strands, revive thinning edges, and stimulate fuller growth.</p>
+                </div>
+              </div>
+              <div class="ingredient-item">
+                <span class="ingredient-num">02</span>
+                <div>
+                  <h4>Raw African Shea &amp; Plantain Ash</h4>
+                  <p>Traditional gentle cleansing and deep lipid restoration for acne-prone, sensitive, and uneven skin.</p>
+                </div>
+              </div>
+              <div class="ingredient-item">
+                <span class="ingredient-num">03</span>
+                <div>
+                  <h4>Glutathione, Vitamin C &amp; Aloe Vera</h4>
+                  <p>Gentle botanical brightening that fades dark spots and restores an even, dewy glow safely.</p>
+                </div>
+              </div>
+              <div class="ingredient-item">
+                <span class="ingredient-num">04</span>
+                <div>
+                  <h4>100% Unadulterated Wild Honey</h4>
+                  <p>Sourced directly from farmers — completely raw, undiluted, and packed with natural enzymes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Verified Customer Testimonials -->
+      <section class="reviews-section" id="reviews">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="section-kicker">Real Results</span>
+            <h2 class="section-title">Loved by Our Community</h2>
+            <p class="section-subtitle">See why families across Nigeria trust HB Sure for their daily skincare, haircare, and wellness routines.</p>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-text">
+                "The Hair Magic booster and Hair Oil completely revived my front edges within 6 weeks! Zero itching, smells naturally herbal, and my hair feels noticeably thicker."
+              </p>
+              <div class="review-author">
+                <div class="avatar">A</div>
+                <div>
+                  <strong>Amina Yusuf</strong>
+                  <span>Verified Buyer · Hair Magic &amp; Hair Oil</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-text">
+                "I love that the African Black Soap is gentle enough for both me and my kids. It cleared stubborn blemishes on my back and leaves my skin super soft without drying."
+              </p>
+              <div class="review-author">
+                <div class="avatar">C</div>
+                <div>
+                  <strong>Chidinma Okafor</strong>
+                  <span>Verified Buyer · African Black Soap</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-text">
+                "Finally a natural roll-on that actually lasts all day without staining white shirts or irritating sensitive skin. And the wild honey is the purest I've tasted in years."
+              </p>
+              <div class="review-author">
+                <div class="avatar">Z</div>
+                <div>
+                  <strong>Zainab Bello</strong>
+                  <span>Verified Buyer · Roll-On &amp; Wild Honey</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter & Contact Strip -->
+      <section class="newsletter-section" id="contact">
+        <div class="container newsletter-box">
+          <div class="newsletter-copy">
+            <span class="section-kicker">Stay Connected</span>
+            <h2>Join the HB Sure Wellness List</h2>
+            <p>Receive exclusive seasonal offers, natural hair &amp; skin care routines, and early access to fresh batches.</p>
+          </div>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-input-group">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <span class="newsletter-note">No spam ever. Unsubscribe anytime.</span>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modern Multi-Column Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand footer-brand">
+            <img src="./img/logoo.jpg" alt="HB Sure Logo" class="brand-logo" />
+            <div class="brand-text">
+              <span class="brand-name">HB SURE</span>
+              <span class="brand-sub">Premium Botanicals</span>
+            </div>
+          </a>
+          <p class="footer-about">
+            100% natural, chemical-free haircare, skincare, body care, and pure wild honey thoughtfully crafted for healthier everyday living.
+          </p>
+          <div class="footer-socials">
+            <a href="https://wa.me/2348101065401" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a>
+            <a href="#contact" aria-label="Instagram">Instagram</a>
+            <a href="#contact" aria-label="Facebook">Facebook</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop Categories</h4>
+          <ul>
+            <li><a href="#shop" data-footer-filter="all">All Products</a></li>
+            <li><a href="#shop" data-footer-filter="Hair Care">Hair Care</a></li>
+            <li><a href="#shop" data-footer-filter="Skin Care">Skin Care</a></li>
+            <li><a href="#shop" data-footer-filter="Body Care">Body Care</a></li>
+            <li><a href="#shop" data-footer-filter="Wellness">Pure Wild Honey</a></li>
+            <li><a href="#shop" data-footer-filter="Home & Fresh">Air Fresheners</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#story">Our Natural Promise</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+            <li><a href="#" id="footerViewCart">View Shopping Bag</a></li>
+            <li><a href="https://wa.me/2348101065401" target="_blank" rel="noopener noreferrer">Wholesale &amp; Bulk Orders</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-list">
+            <li><strong>Phone / WhatsApp:</strong> <a href="tel:+2348101065401">+234 810 106 5401</a></li>
+            <li><strong>Hours:</strong> Mon – Sat, 9:00 AM – 6:00 PM</li>
+            <li><strong>Delivery:</strong> Nationwide Shipping Across Nigeria</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; <span id="currentYear">2026</span> HB Sure Premium Products. All rights reserved.</p>
+          <p class="footer-tagline">100% Pure · Harmful Chemical-Free</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Backdrop Overlay for Drawers & Modals -->
+    <div class="overlay-backdrop" id="overlayBackdrop" aria-hidden="true"></div>
+
+    <!-- Slide-Over Shopping Bag Drawer -->
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <h2 id="cartDrawerTitle">Your Bag</h2>
+          <span class="drawer-subtitle" id="cartItemSummary">0 items</span>
+        </div>
+        <button class="icon-btn" id="cartCloseBtn" aria-label="Close shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Free Shipping Progress -->
+      <div class="shipping-progress-wrap" id="shippingProgressWrap">
+        <p class="shipping-progress-text" id="shippingProgressText">Add &#8358;25,000 more for free delivery</p>
+        <div class="shipping-bar-track">
+          <div class="shipping-bar-fill" id="shippingBarFill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="cart-items-body" id="cartItemsBody">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="drawer-footer" id="cartFooter">
+        <form class="promo-form" id="promoForm">
+          <input type="text" id="promoInput" placeholder="Promo code (try HBSURE20)" aria-label="Promo code" />
+          <button type="submit" class="btn btn-outline btn-sm">Apply</button>
+        </form>
+        <div class="promo-applied-tag hidden" id="promoAppliedTag">
+          <span>Code <strong>HBSURE20</strong> applied (20% off)</span>
+          <button type="button" id="removePromoBtn" class="text-btn">Remove</button>
+        </div>
+
+        <div class="cart-totals">
+          <div class="total-row">
+            <span>Subtotal</span>
+            <span id="cartSubtotal">&#8358;0</span>
+          </div>
+          <div class="total-row discount-row hidden" id="cartDiscountRow">
+            <span>Discount (20%)</span>
+            <span id="cartDiscount">-&#8358;0</span>
+          </div>
+          <div class="total-row">
+            <span>Delivery</span>
+            <span id="cartShipping">&#8358;2,000</span>
+          </div>
+          <div class="total-row grand-total">
+            <span>Total</span>
+            <span id="cartGrandTotal">&#8358;0</span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-full btn-lg" id="proceedCheckoutBtn" type="button">
+          Proceed to Checkout
+        </button>
+      </div>
+    </aside>
+
+    <!-- Product Quick-View Modal -->
+    <div class="modal-wrapper" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-card product-modal-card">
+        <button class="modal-close-btn" id="productModalClose" aria-label="Close product details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div class="product-modal-grid">
+          <div class="modal-gallery">
+            <div class="modal-main-img-wrap">
+              <img id="modalMainImg" src="" alt="" />
+              <span class="modal-badge" id="modalBadge"></span>
+            </div>
+            <div class="modal-thumbs" id="modalThumbs"></div>
+          </div>
+
+          <div class="modal-details">
+            <span class="modal-category" id="modalCategory"></span>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <div class="modal-rating-row">
+              <span class="stars" id="modalStars">★★★★★</span>
+              <span class="rating-meta" id="modalRatingMeta"></span>
+              <span class="size-pill" id="modalSize"></span>
+            </div>
+
+            <div class="modal-price-row">
+              <span class="modal-price" id="modalPrice"></span>
+              <span class="modal-compare-price" id="modalComparePrice"></span>
+            </div>
+
+            <p class="modal-description" id="modalDescription"></p>
+
+            <div class="modal-section">
+              <h4>Key Natural Ingredients</h4>
+              <div class="ingredient-chips" id="modalIngredients"></div>
+            </div>
+
+            <div class="modal-section">
+              <h4>How to Use</h4>
+              <p class="modal-usage" id="modalUsage"></p>
+            </div>
+
+            <div class="modal-purchase-bar">
+              <div class="qty-stepper" aria-label="Select quantity">
+                <button type="button" id="modalQtyMinus" aria-label="Decrease quantity">−</button>
+                <span id="modalQtyValue">1</span>
+                <button type="button" id="modalQtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary flex-1" id="modalAddToBagBtn">
+                Add to Bag
+              </button>
+              <button type="button" class="btn btn-outline" id="modalBuyNowBtn">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Checkout Modal (Formspree + WhatsApp Express) -->
+    <div class="modal-wrapper" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle" aria-hidden="true">
+      <div class="modal-card checkout-modal-card">
+        <button class="modal-close-btn" id="checkoutModalClose" aria-label="Close checkout">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div id="checkoutFormView" class="checkout-grid">
+          <div class="checkout-form-col">
+            <span class="section-kicker">Complete Your Order</span>
+            <h2 id="checkoutModalTitle">Delivery Details</h2>
+            <p class="checkout-intro">Fill in your delivery information below. Our team will confirm your order promptly.</p>
+
+            <form id="checkoutForm" action="https://formspree.io/f/xnnjwqzy" method="POST">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="customerName">Full Name *</label>
+                  <input type="text" id="customerName" name="customers-name" placeholder="e.g., Amina Yusuf" required />
+                </div>
+                <div class="field">
+                  <label for="customerPhone">Phone / WhatsApp Number *</label>
+                  <input type="tel" inputmode="tel" autocomplete="tel" id="customerPhone" name="customers-phone-number" placeholder="e.g., 0803 123 4567" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="customerEmail">Email Address (Optional)</label>
+                <input type="email" id="customerEmail" name="customers-email" placeholder="you@example.com" />
+              </div>
+
+              <div class="field">
+                <label for="customerAddress">Home / Delivery Address *</label>
+                <input type="text" id="customerAddress" name="customers-home-address" placeholder="Street address, area, city & state" required />
+              </div>
+
+              <div class="field">
+                <label for="customerNotes">Delivery Notes (Optional)</label>
+                <textarea id="customerNotes" name="delivery-notes" rows="2" placeholder="Landmark or preferred delivery time..."></textarea>
+              </div>
+
+              <!-- Hidden structured order fields for Formspree -->
+              <input type="hidden" id="orderItemsField" name="name-of-product-needed" />
+              <input type="hidden" id="orderQtyField" name="amount-of-product-needed" />
+              <input type="hidden" id="orderTotalField" name="order-total" />
+
+              <div class="checkout-actions">
+                <button type="submit" class="btn btn-primary btn-full btn-lg" id="submitOrderBtn">
+                  Place Order Now
+                </button>
+                <button type="button" class="btn btn-whatsapp btn-full" id="whatsappCheckoutBtn">
+                  Or Complete Order via WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="checkout-summary-col">
+            <h3>Order Summary</h3>
+            <div class="checkout-items-list" id="checkoutItemsList"></div>
+            <div class="checkout-totals" id="checkoutTotals"></div>
+            <div class="checkout-trust">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Tamper-sealed packaging · Pay on delivery or transfer upon confirmation.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Confirmation State -->
+        <div id="checkoutSuccessView" class="checkout-success hidden">
+          <div class="success-icon">✓</div>
+          <h2>Thank You! Your Order Has Been Received</h2>
+          <p id="checkoutSuccessSummary">We have received your order details and will reach out shortly to arrange delivery.</p>
+          <div class="success-actions">
+            <a id="successWhatsappLink" href="https://wa.me/2348101065401" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              Send Copy on WhatsApp
+            </a>
+            <button type="button" class="btn btn-outline" id="continueShoppingBtn">
+              Continue Shopping
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Mobile Sticky Bag Bar -->
+    <button type="button" class="mobile-cart-bar hidden" id="mobileCartBar" aria-label="Open shopping bag">
+      <div class="mobile-cart-bar-left">
+        <span class="mobile-cart-pill" id="mobileCartCount">0</span>
+        <span>View Bag</span>
+      </div>
+      <div class="mobile-cart-bar-right">
+        <strong id="mobileCartTotal">&#8358;0</strong>
+        <span aria-hidden="true">→</span>
+      </div>
+    </button>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
